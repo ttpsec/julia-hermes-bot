@@ -1,0 +1,37 @@
+# node modules + venv
+node_modules/
+venv/
+__pycache__/
+*.pyc
+
+# secrets
+.env
+secrets.json
+*.bak.*
+
+# session
+session/
+*.session.json
+
+# logs
+*.log
+logs/
+
+# state (regenerated)
+allowlist.json
+blacklist.json
+bot_mentions.json
+strikes_unified.json
+tox_strikes.json
+mute.json
+exits.json
+scheduled.json
+captcha_pending.json
+conv/
+
+# archive (private user data)
+archive/
+
+# OS
+.DS_Store
+Thumbs.db
